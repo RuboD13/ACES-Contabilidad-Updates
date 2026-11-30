@@ -1,7 +1,7 @@
 {
   "artifact_url": "https://raw.githubusercontent.com/RuboD13/ACES-Contabilidad-Updates/main/ACES_Contabilidad.exe",
   "key_id": "release",
-  "sha256": "40699a9e5b1741dc5604d5bf8e82f1f1bbafc41918305bcf3db6f05a98709476",
-  "signature": "Nhm0zsI5_0S6CQc1-LA9No89QIo6j22SIKBabGTpvrtqIecF2vF_OBmoJmRVoooOvPK4upVS_xe7sB6FJ62sCQ",
-  "version": "1.0.5"
+  "sha256": "967323ccc4861d2f40bc5511ccbb6f2d7f825a69d705e50991892934ef1f2eec",
+  "signature": "BGPWqwohNBpK3jCErYyRgdj2qMT_CiEVqU0PK7LSdvLQT_WNmUTDxifMds3eqTunaHCnk4o6eHJ4iqPAGlq9Cg",
+  "version": "1.0.6"
 }
